@@ -1,31 +1,31 @@
 Symbol,Name,Weight,Price,Chg,% Chg
-GS,Goldman Sachs Group Inc.,9.87%,823.94,9.43,1.16%
-CAT,Caterpillar Inc.,6.85%,571.8,2.16,0.38%
-AMGN,Amgen Inc,5.69%,475.19,3.24,0.69%
-MSFT,Microsoft Corp,5.41%,451.78,12.58,2.86%
-V,VISA Inc.,5.13%,428.56,4.92,1.16%
-TRV,"The Travelers Companies, Inc.",4.56%,380.31,2.81,0.74%
-UNH,UNITEDHEALTH GROUP INCORPORATED (Delaware),4.16%,347.38,-1.78,-0.51%
-SHW,The Sherwin-Williams Company,4.08%,340.22,3.72,1.11%
-AAPL,Apple Inc.,4.05%,338.09,9.36,2.85%
-HD,"Home Depot, Inc.",3.99%,333.14,3.03,0.92%
-JPM,JPMorgan Chase & Co.,3.65%,304.56,3.67,1.22%
-AXP,American Express Company,3.63%,302.62,4.5,1.51%
-MCD,McDonald's Corporation,3.39%,283.05,3.37,1.20%
-GOOGL,Alphabet Inc. Class A Common Stock,3.39%,282.81,2.89,1.03%
-IBM,International Business Machines Corporation,3.33%,277.72,6.9,2.55%
-AMZN,Amazon.Com Inc,3.17%,264.92,5.49,2.12%
-JNJ,Johnson & Johnson,3.05%,254.37,1.45,0.57%
-HON,"Honeywell International, Inc.",2.74%,229.05,7.94,3.59%
-CVX,Chevron Corporation,2.40%,200.58,3.84,1.95%
-MMM,3M Company,2.21%,184.91,3.25,1.79%
-PG,Procter & Gamble Company,2.09%,174.59,2.69,1.56%
-CRM,"Salesforce, Inc.",1.89%,157.75,-1.49,-0.94%
-BA,Boeing Company,1.87%,156.24,4.04,2.65%
-NVDA,Nvidia Corp,1.69%,140.91,3.14,2.28%
-MRK,"Merck & Co., Inc.",1.63%,136.19,-1.7,-1.24%
-CSCO,"Cisco Systems, Inc. Common Stock (DE)",1.57%,130.81,5.59,4.46%
-DIS,The Walt Disney Company,1.55%,129.49,3.12,2.47%
-WMT,Walmart Inc. Common Stock,1.46%,121.64,1.52,1.27%
-KO,Coca-Cola Company,1.12%,93.43,0.64,0.69%
-NKE,"Nike, Inc.",0.38%,31.82,-2.18,-6.42%
+GS,Goldman Sachs Group Inc.,9.79%,820.25,-2.67,-0.32%
+CAT,Caterpillar Inc.,6.94%,581.0,9.89,1.73%
+AMGN,Amgen Inc,5.61%,469.81,-5.73,-1.20%
+MSFT,Microsoft Corp,5.49%,460.07,7.93,1.75%
+V,VISA Inc.,5.17%,433.05,4.84,1.13%
+TRV,"The Travelers Companies, Inc.",4.53%,379.13,-1.14,-0.30%
+UNH,UNITEDHEALTH GROUP INCORPORATED (Delaware),4.15%,347.39,0.11,0.03%
+AAPL,Apple Inc.,4.08%,341.94,4.18,1.24%
+SHW,The Sherwin-Williams Company,4.02%,336.35,-4.42,-1.30%
+HD,"Home Depot, Inc.",3.91%,327.65,-4.55,-1.37%
+JPM,JPMorgan Chase & Co.,3.66%,306.24,2.0,0.66%
+AXP,American Express Company,3.59%,300.65,-1.57,-0.52%
+GOOGL,Alphabet Inc. Class A Common Stock,3.47%,290.72,8.23,2.91%
+MCD,McDonald's Corporation,3.36%,281.63,-0.97,-0.34%
+IBM,International Business Machines Corporation,3.36%,281.22,4.64,1.68%
+AMZN,Amazon.Com Inc,3.21%,268.85,4.47,1.69%
+JNJ,Johnson & Johnson,3.04%,254.68,0.56,0.22%
+HON,"Honeywell International, Inc.",2.74%,229.63,2.13,0.94%
+CVX,Chevron Corporation,2.44%,204.22,3.65,1.82%
+MMM,3M Company,2.21%,185.28,-0.15,-0.08%
+PG,Procter & Gamble Company,2.07%,173.44,-0.84,-0.48%
+BA,Boeing Company,1.92%,161.04,4.7,3.01%
+CRM,"Salesforce, Inc.",1.86%,155.6,-2.06,-1.31%
+NVDA,Nvidia Corp,1.69%,141.48,0.26,0.19%
+MRK,"Merck & Co., Inc.",1.63%,136.22,0.19,0.14%
+CSCO,"Cisco Systems, Inc. Common Stock (DE)",1.57%,131.63,0.66,0.50%
+DIS,The Walt Disney Company,1.56%,130.38,1.26,0.97%
+WMT,Walmart Inc. Common Stock,1.45%,121.65,-0.13,-0.11%
+KO,Coca-Cola Company,1.11%,92.8,-0.58,-0.62%
+NKE,"Nike, Inc.",0.39%,32.35,0.6,1.89%
