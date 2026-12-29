@@ -1,504 +1,504 @@
 Symbol,Name,Weight,Price,Chg,% Chg
-AAPL,Apple Inc.,7.38%,343.94,-1.73,-0.50%
-MSFT,Microsoft Corp,5.10%,465.36,-1.27,-0.27%
-NVDA,Nvidia Corp,5.04%,142.22,0.39,0.28%
-AMZN,Amazon.Com Inc,4.38%,274.15,-0.06,-0.02%
-AVGO,Broadcom Inc. Common Stock,2.85%,404.38,6.0,1.51%
-META,"Meta Platforms, Inc. Class A Common Stock",2.75%,728.38,-8.51,-1.16%
-GOOGL,Alphabet Inc. Class A Common Stock,2.71%,290.35,-2.56,-0.88%
-GOOG,Alphabet Inc. Class C Capital Stock,2.53%,286.08,-3.12,-1.08%
-TSLA,"Tesla, Inc. Common Stock",2.25%,385.06,-8.46,-2.15%
-BRK.B,BERKSHIRE HATHAWAY Class B,1.85%,589.55,1.71,0.29%
-LLY,Eli Lilly & Co.,1.77%,1346.08,-3.73,-0.28%
-WMT,Walmart Inc. Common Stock,1.46%,124.46,-0.25,-0.20%
-MU,"Micron Technology, Inc.",1.25%,744.66,-15.53,-2.04%
-V,VISA Inc.,1.23%,446.67,-0.75,-0.17%
-JPM,JPMorgan Chase & Co.,1.22%,311.54,0.04,0.01%
-AMD,Advanced Micro Devices,1.18%,483.62,2.52,0.52%
-XOM,ExxonMobil Holdings Corporation,0.97%,161.06,0.91,0.57%
-JNJ,Johnson & Johnson,0.92%,259.62,1.86,0.72%
-MA,Mastercard Incorporated,0.88%,683.33,-2.16,-0.31%
-CSCO,"Cisco Systems, Inc. Common Stock (DE)",0.77%,132.38,-0.85,-0.64%
-ABBV,ABBVIE INC.,0.77%,293.43,0.81,0.28%
-PLTR,Palantir Technologies Inc. Class A Common Stock,0.73%,206.57,-1.59,-0.76%
-COST,Costco Wholesale Corp,0.69%,1054.0,2.19,0.21%
-CVX,Chevron Corporation,0.61%,213.25,3.52,1.68%
-PANW,"Palo Alto Networks, Inc. Common Stock",0.61%,499.99,-0.96,-0.19%
-KO,Coca-Cola Company,0.60%,94.93,0.86,0.91%
-PG,Procter & Gamble Company,0.60%,175.49,-1.0,-0.57%
-GE,GE Aerospace,0.55%,358.76,-1.36,-0.38%
-ORCL,Oracle Corp,0.54%,117.71,-2.33,-1.94%
-MRK,"Merck & Co., Inc.",0.50%,138.18,-0.68,-0.49%
-HD,"Home Depot, Inc.",0.49%,331.0,-1.4,-0.42%
-BAC,Bank of America Corporation,0.48%,47.2,-0.25,-0.53%
-UNH,UNITEDHEALTH GROUP INCORPORATED (Delaware),0.47%,354.8,4.45,1.27%
-INTC,Intel Corp,0.46%,58.5,1.43,2.51%
-ANET,Arista Networks,0.44%,234.82,0.28,0.12%
-PM,Philip Morris International Inc.,0.43%,185.25,0.88,0.48%
-RTX,RTX Corporation,0.42%,210.97,-0.41,-0.19%
-TMO,"Thermo Fisher Scientific, Inc.",0.40%,727.07,-1.2,-0.16%
-TXN,Texas Instruments Incorporated,0.40%,294.63,0.94,0.32%
-CAT,Caterpillar Inc.,0.40%,586.35,-2.43,-0.41%
-CRWD,"CrowdStrike Holdings, Inc. Class A Common Stock",0.40%,260.01,0.37,0.14%
-IBM,International Business Machines Corporation,0.39%,281.93,-2.6,-0.91%
-NFLX,NetFlix Inc,0.39%,64.66,-0.93,-1.41%
-MS,Morgan Stanley,0.39%,167.97,-0.69,-0.41%
-AMGN,Amgen Inc,0.38%,475.25,-1.19,-0.25%
-AMAT,Applied Materials Inc,0.36%,305.06,7.54,2.53%
-WFC,Wells Fargo & Co.,0.35%,79.58,-0.26,-0.33%
-GS,Goldman Sachs Group Inc.,0.35%,817.75,-1.45,-0.18%
-LIN,Linde plc Ordinary Share,0.35%,510.64,2.39,0.47%
-LRCX,Lam Research Corp,0.34%,185.83,6.78,3.79%
-DIS,The Walt Disney Company,0.34%,134.98,-1.29,-0.95%
-DELL,Dell Technologies Inc.,0.33%,357.01,-12.69,-3.43%
-GEV,GE Vernova Inc.,0.32%,815.69,1.95,0.24%
-VZ,Verizon Communications,0.31%,51.33,0.04,0.07%
-GILD,Gilead Sciences Inc,0.31%,167.16,3.83,2.34%
-AXP,American Express Company,0.30%,307.43,0.77,0.25%
-MCD,McDonald's Corporation,0.30%,287.54,0.51,0.18%
-WELL,Welltower Inc.,0.29%,266.14,-0.67,-0.25%
-APH,Amphenol Corporation,0.29%,79.06,0.59,0.75%
-PEP,"PepsiCo, Inc.",0.28%,141.0,-0.93,-0.65%
-ABT,Abbott Laboratories,0.27%,107.33,-0.7,-0.64%
-C,Citigroup Inc.,0.27%,112.03,-0.19,-0.17%
-KLAC,KLA Corporation Common Stock,0.27%,141.88,3.28,2.37%
-TMUS,"T-Mobile US, Inc.",0.27%,172.13,-0.76,-0.44%
-BLK,"Blackrock, Inc.",0.26%,1145.36,3.33,0.29%
-NEE,"NextEra Energy, Inc.",0.26%,84.08,0.13,0.15%
-QCOM,Qualcomm Inc,0.26%,164.0,-0.87,-0.52%
-ADI,"Analog Devices, Inc.",0.26%,361.64,2.32,0.65%
-UNP,Union Pacific Corp.,0.26%,293.61,3.5,1.21%
-DE,Deere & Company,0.26%,640.98,-0.26,-0.04%
-DHR,Danaher Corporation,0.25%,239.75,0.26,0.11%
-APP,Applovin Corporation Class A Common Stock,0.24%,499.5,-6.15,-1.22%
-T,AT&T Inc.,0.24%,24.48,0.04,0.16%
-SCHW,The Charles Schwab Corporation,0.24%,95.5,-0.04,-0.04%
-COP,ConocoPhillips,0.24%,137.66,1.42,1.04%
-TJX,"TJX Companies, Inc. (The)",0.23%,141.34,1.76,1.26%
-PFE,Pfizer Inc.,0.22%,26.73,0.02,0.07%
-ISRG,Intuitive Surgical Inc.,0.22%,436.36,-1.92,-0.44%
-FTNT,"Fortinet, Inc.",0.22%,203.04,0.9,0.45%
-MRVL,"Marvell Technology, Inc. Common Stock",0.21%,161.63,1.01,0.63%
-LMT,Lockheed Martin Corp.,0.21%,623.63,-1.16,-0.19%
-CB,Chubb Limited,0.21%,363.85,0.87,0.24%
-STX,Seagate Technology Holdings PLC Ordinary Shares (Ireland),0.21%,605.35,4.32,0.72%
-SPGI,S&P Global Inc.,0.20%,470.37,0.22,0.05%
-ACN,Accenture PLC,0.20%,228.58,2.82,1.25%
-WDC,Western Digital Corp.,0.20%,357.5,-2.27,-0.63%
-PGR,Progressive Corporation,0.20%,231.22,0.76,0.33%
-VRTX,Vertex Pharmaceuticals Inc,0.20%,522.61,-2.8,-0.53%
-ETN,"Eaton Corporation, plc Ordinary Shares",0.19%,335.86,0.58,0.17%
-MO,"Altria Group, Inc.",0.19%,77.58,0.16,0.20%
-BA,Boeing Company,0.19%,161.62,-0.6,-0.37%
-MCK,McKesson Corporation,0.19%,1101.17,8.31,0.76%
-PLD,"PROLOGIS, INC.",0.19%,133.28,0.25,0.18%
-ADP,Automatic Data Processing,0.19%,318.37,0.78,0.25%
-UBER,"Uber Technologies, Inc.",0.18%,60.84,-0.83,-1.34%
-CRM,"Salesforce, Inc.",0.18%,155.9,-0.77,-0.49%
-SBUX,Starbucks Corp,0.18%,107.92,1.26,1.18%
-LOW,Lowe's Companies Inc.,0.18%,218.86,-0.54,-0.25%
-PH,Parker-Hannifin Corporation,0.18%,958.43,2.73,0.29%
-BMY,Bristol-Myers Squibb Co.,0.17%,56.73,0.2,0.35%
-CME,CME Group Inc.,0.17%,321.3,-0.66,-0.21%
-MDT,Medtronic plc,0.17%,93.56,-0.7,-0.74%
-SYK,Stryker Corporation,0.17%,296.78,-2.2,-0.74%
-BKNG,Booking Holdings Inc. Common Stock,0.17%,151.88,-1.12,-0.73%
-NEM,Newmont Corporation,0.17%,107.77,-0.92,-0.85%
-SO,The Southern Company,0.16%,94.44,0.06,0.06%
-REGN,Regeneron Pharmaceuticals Inc,0.16%,1039.73,-9.78,-0.93%
-HCA,"HCA Healthcare, Inc.",0.16%,513.24,-2.24,-0.43%
-EQIX,"Equinix, Inc. Common Stock REIT",0.16%,1078.69,5.73,0.53%
-ABNB,"Airbnb, Inc. Class A Common Stock",0.16%,181.71,-2.91,-1.58%
-MAR,Marriott International Class A Common Stock,0.16%,408.38,4.93,1.22%
-COF,Capital One Financial,0.15%,171.26,-0.62,-0.36%
-GD,General Dynamics Corporation,0.15%,379.05,-2.27,-0.60%
-CVS,CVS HEALTH CORPORATION,0.15%,79.91,-0.52,-0.65%
-MRSH,Marsh,0.15%,214.72,0.43,0.20%
-VLO,Valero Energy Corporation,0.15%,366.1,0.58,0.16%
-ICE,Intercontinental Exchange Inc.,0.15%,182.04,0.16,0.09%
-PWR,"Quanta Services, Inc.",0.15%,667.58,-0.27,-0.04%
-DUK,Duke Energy Corporation,0.15%,128.84,-0.29,-0.23%
-SNDK,Sandisk Corporation Common Stock,0.15%,87.68,0.22,0.25%
-MPC,MARATHON PETROLEUM CORPORATION,0.15%,365.5,-0.64,-0.18%
-PSX,PHILLIPS 66,0.15%,254.76,1.95,0.77%
-HWM,Howmet Aerospace Inc.,0.15%,248.01,-1.83,-0.73%
-UPS,"United Parcel Service, Inc. Class B",0.15%,115.38,0.25,0.21%
-MMM,3M Company,0.14%,189.06,2.07,1.11%
-CMCSA,Comcast Corp,0.14%,27.46,0.11,0.38%
-CEG,Constellation Energy Corporation Common Stock,0.14%,274.45,-6.2,-2.21%
-WM,"Waste Management, Inc.",0.14%,240.84,-0.68,-0.28%
-BNY,Bank of New York Mellon Corporation,0.14%,142.07,0.03,0.02%
-AMT,American Tower Corporation,0.14%,204.0,-0.29,-0.14%
-MRNA,"Moderna, Inc. Common Stock",0.14%,233.3,-17.56,-7.00%
-MSI,"Motorola Solutions, Inc. New",0.14%,570.0,1.3,0.23%
-WMB,Williams Companies Inc.,0.14%,74.39,-0.42,-0.57%
-GLW,Corning Incorporated,0.14%,107.0,-0.11,-0.10%
-CSX,CSX Corporation,0.13%,49.52,0.01,0.01%
-BX,Blackstone Inc.,0.13%,115.38,-0.3,-0.26%
-CTAS,Cintas Corp,0.13%,228.72,0.41,0.18%
-EMR,Emerson Electric Co.,0.13%,164.8,0.41,0.25%
-MNST,Monster Beverage Corporation,0.13%,44.55,0.03,0.08%
-TT,Trane Technologies plc,0.13%,393.24,-4.09,-1.03%
-ECL,"Ecolab, Inc.",0.13%,306.32,-0.5,-0.16%
-JCI,Johnson Controls International plc,0.13%,141.78,-0.59,-0.42%
-ELV,"Elevance Health, Inc.",0.12%,390.17,2.64,0.68%
-MCO,Moody's Corporation,0.12%,483.78,-1.72,-0.35%
-USB,U.S. Bancorp,0.12%,53.44,-0.12,-0.22%
-SHW,The Sherwin-Williams Company,0.12%,344.57,-2.26,-0.65%
-KKR,KKR & Co. Inc.,0.12%,93.05,-1.13,-1.20%
-NOW,"SERVICENOW, INC.",0.12%,79.68,-0.58,-0.73%
-NOC,Northrop Grumman Corp.,0.12%,580.68,-1.56,-0.27%
-MDLZ,"Mondelez International, Inc. Class A",0.12%,64.25,0.36,0.56%
-PNC,PNC Financial Services Group,0.12%,204.75,1.75,0.86%
-RCL,Royal Caribbean Group,0.12%,302.0,-7.44,-2.40%
-ADBE,Adobe Inc.,0.12%,207.27,-2.03,-0.97%
-HLT,Hilton Worldwide Holdings Inc. Common Stock,0.12%,360.96,3.68,1.03%
-ITW,Illinois Tool Works Inc.,0.12%,282.54,1.43,0.51%
-SNPS,Synopsys Inc,0.12%,420.85,-4.88,-1.15%
-TRV,"The Travelers Companies, Inc.",0.12%,384.04,-1.94,-0.50%
-EOG,"EOG Resources, Inc.",0.11%,148.81,1.09,0.74%
-GM,General Motors Company Common Stock,0.11%,91.08,-0.59,-0.64%
-DASH,"DoorDash, Inc. Class A Common Stock",0.11%,175.2,-2.14,-1.21%
-CDNS,Cadence Design Systems,0.11%,278.31,-1.31,-0.47%
-CL,Colgate-Palmolive Company,0.11%,95.89,-0.42,-0.44%
-RSG,Republic Services Inc.,0.11%,248.35,-0.09,-0.04%
-KMI,"Kinder Morgan, Inc.",0.11%,33.91,-0.15,-0.43%
-NSC,Norfolk Southern Corp.,0.11%,333.05,0.6,0.18%
-FDX,FedEx Corporation,0.11%,316.38,4.88,1.57%
-INTU,Intuit Inc,0.11%,280.38,-4.04,-1.42%
-AJG,Arthur J. Gallagher & Co.,0.11%,287.74,1.07,0.37%
-FCX,Freeport-McMoran Inc.,0.11%,51.41,0.23,0.45%
-HON,"Honeywell International, Inc.",0.11%,232.25,-2.23,-0.95%
-TGT,Target Corporation,0.11%,162.29,4.34,2.75%
-ORLY,"O'Reilly Automotive, Inc.",0.11%,90.22,0.55,0.61%
-SPG,"Simon Property Group, Inc.",0.11%,224.33,0.71,0.32%
-VRT,Vertiv Holdings Co Class A Common Stock,0.11%,187.33,1.78,0.96%
-TDG,TransDigm Group Incorporated,0.11%,1306.07,7.78,0.60%
-URI,"United Rentals, Inc.",0.10%,1138.5,-0.81,-0.07%
-MPWR,"Monolithic Power Systems, Inc.",0.10%,1444.0,8.73,0.61%
-SLB,SLB Limited,0.10%,47.58,0.55,1.16%
-DDOG,"Datadog, Inc. Class A Common Stock",0.10%,194.46,-2.38,-1.21%
-COR,"Cencora, Inc.",0.10%,366.36,3.08,0.85%
-AON,Aon plc Class A,0.10%,328.7,-0.1,-0.03%
-CI,The Cigna Group,0.10%,264.55,-0.16,-0.06%
-APO,"Apollo Global Management, Inc.",0.10%,117.67,0.96,0.82%
-AEP,"American Electric Power Company, Inc.",0.10%,127.08,0.34,0.27%
-NXPI,NXP Semiconductors N.V.,0.10%,271.29,3.77,1.41%
-BSX,Boston Scientific Corp.,0.10%,47.01,-0.04,-0.09%
-TRGP,Targa Resources Corp.,0.10%,316.26,-0.25,-0.08%
-HOOD,"Robinhood Markets, Inc. Class A Common Stock",0.10%,74.04,-2.6,-3.40%
-DLR,"Digital Realty Trust, Inc.",0.10%,175.65,1.0,0.57%
-GWW,"W.W. Grainger, Inc.",0.10%,1412.5,-20.66,-1.44%
-APD,"Air Products & Chemicals, Inc.",0.10%,294.9,-1.26,-0.43%
-HPE,Hewlett Packard Enterprise Company,0.10%,49.74,-1.18,-2.32%
-CAH,"Cardinal Health, Inc.",0.10%,280.82,1.97,0.71%
-ALL,The Allstate Corporation,0.09%,259.75,-4.52,-1.71%
-LNG,Cheniere Energy Inc,0.09%,314.0,-0.6,-0.19%
-NDAQ,"Nasdaq, Inc. Common Stock",0.09%,114.47,-0.64,-0.56%
-TEL,TE Connectivity plc,0.09%,220.87,0.51,0.23%
-BE,Bloom Energy Corporation,0.09%,214.0,1.58,0.75%
-KMB,Kimberly-Clark Corp.,0.09%,102.99,-0.36,-0.35%
-NUE,Nucor Corporation,0.09%,277.8,2.04,0.74%
-ROST,Ross Stores Inc,0.09%,196.06,2.32,1.20%
-CMI,Cummins Inc.,0.09%,454.0,-2.52,-0.55%
-PSA,Public Storage,0.09%,326.35,-0.83,-0.25%
-EW,Edwards Lifesciences Corp,0.09%,105.41,-0.72,-0.67%
-FAST,Fastenal Co,0.09%,52.66,0.23,0.44%
-OKE,"Oneok, Inc.",0.09%,95.16,0.25,0.27%
-D,"Dominion Energy, Inc Common Stock",0.09%,67.04,0.06,0.09%
-CRH,CRH Public Limited Company,0.09%,88.27,-0.23,-0.26%
-MET,"MetLife, Inc.",0.09%,92.75,0.57,0.62%
-CVNA,Carvana Co.,0.09%,80.07,-0.58,-0.72%
-AFL,Aflac Inc.,0.09%,116.89,0.59,0.50%
-BDX,"Becton, Dickinson and Co.",0.09%,213.07,0.66,0.31%
-IDXX,Idexx Laboratories Inc,0.08%,729.48,-2.66,-0.36%
-LITE,Lumentum Holdings Inc. Common Stock,0.08%,631.79,-0.54,-0.08%
-O,Realty Income Corporation,0.08%,60.13,0.2,0.33%
-PCAR,Paccar Inc,0.08%,107.25,-0.28,-0.26%
-AME,"Ametek, Inc.",0.08%,241.94,0.49,0.20%
-HONA,Honeywell Aerospace Inc. Common Stock,0.08%,174.28,0.28,0.16%
-GRMN,Garmin Ltd,0.08%,286.17,0.46,0.16%
-DAL,"Delta Air Lines, Inc.",0.08%,83.36,-0.89,-1.06%
-OXY,Occidental Petroleum Corporation,0.08%,53.02,0.48,0.91%
-HUM,Humana Inc.,0.08%,439.35,4.24,0.97%
-VMRK,Vivmark Residential,0.08%,68.06,-0.66,-0.97%
-KEYS,"Keysight Technologies, Inc.",0.08%,307.39,-0.24,-0.08%
-A,Agilent Technologies Inc.,0.08%,184.65,-0.7,-0.38%
-SRE,Sempra,0.08%,79.17,-0.17,-0.22%
-LHX,"L3Harris Technologies, Inc.",0.08%,275.85,1.1,0.40%
-TFC,Truist Financial Corporation,0.08%,42.73,-0.12,-0.27%
-XEL,"Xcel Energy, Inc.",0.08%,79.68,-0.54,-0.67%
-ETR,Entergy Corporation,0.07%,105.17,-1.56,-1.46%
-F,Ford Motor Company,0.07%,12.54,-0.21,-1.61%
-VST,Vistra Corp.,0.07%,147.41,-1.33,-0.89%
-NKE,"Nike, Inc.",0.07%,33.64,0.35,1.05%
-COHR,Coherent Corp.,0.07%,252.64,-4.76,-1.85%
-DVN,Devon Energy Corporation,0.07%,43.35,-0.24,-0.55%
-VTR,"Ventas, Inc.",0.07%,92.58,-0.55,-0.59%
-FANG,"Diamondback Energy, Inc.",0.07%,175.13,0.18,0.10%
-WAB,Wabtec Inc.,0.07%,290.77,-0.06,-0.02%
-AZO,"AutoZone, Inc.",0.07%,3054.82,-0.24,-0.01%
-BKR,Baker Hughes Company,0.07%,48.74,-0.08,-0.15%
-KDP,Keurig Dr Pepper Inc.,0.07%,33.51,0.1,0.28%
-WAT,Waters Corp,0.07%,485.08,-1.04,-0.21%
-PYPL,"PayPal Holdings, Inc. Common Stock",0.07%,56.62,-0.55,-0.97%
-FERG,Ferguson Enterprises Inc.,0.07%,243.05,1.16,0.48%
-CMG,"Chipotle Mexican Grill, Inc.",0.07%,36.9,-0.27,-0.74%
-MSCI,"MSCI, Inc.",0.07%,650.37,-3.68,-0.56%
-LYV,Live Nation Entertainment Inc.,0.07%,195.73,-1.77,-0.90%
-P,"Everpure, Inc.",0.07%,137.47,-3.22,-2.29%
-VEEV,Veeva Systems Inc.,0.07%,278.05,3.67,1.34%
-EXC,Exelon Corporation,0.07%,43.94,-0.11,-0.25%
-IQV,IQVIA Holdings Inc.,0.07%,275.75,-0.92,-0.33%
-ADSK,Autodesk Inc,0.07%,217.19,-1.47,-0.67%
-XYZ,"Block, Inc.",0.07%,74.66,0.31,0.42%
-VYLR,Vylor Inc.,0.07%,67.59,-0.09,-0.13%
-ROP,"Roper Technologies, Inc. Common Stock",0.07%,454.62,2.49,0.55%
-SKYD,Skydance Corporation,0.07%,8.88,0.12,1.31%
-YUM,"Yum! Brands, Inc.",0.07%,166.96,-0.92,-0.55%
-BIIB,Biogen Inc. Common Stock,0.07%,302.5,-1.93,-0.63%
-ROK,"Rockwell Automation, Inc.",0.07%,405.07,0.74,0.18%
-RKT,"Rocket Companies, Inc.",0.07%,15.61,-0.03,-0.20%
-STT,State Street Corporation,0.07%,162.72,3.9,2.45%
-ED,"Consolidated Edison, Inc.",0.06%,117.61,-0.48,-0.40%
-EBAY,eBay Inc,0.06%,97.39,-1.16,-1.17%
-FITB,Fifth Third Bancorp,0.06%,47.23,-0.04,-0.08%
-AMP,"Ameriprise Financial, Inc.",0.06%,483.14,-1.84,-0.38%
-CARR,Carrier Global Corporation,0.06%,50.65,-0.33,-0.65%
-FIX,"Comfort Systems USA, Inc.",0.06%,1180.54,-10.79,-0.91%
-PAYX,Paychex Inc,0.06%,114.0,1.08,0.96%
-KR,The Kroger Co.,0.06%,69.48,0.31,0.45%
-OKTA,"Okta, Inc. Class A Common Stock",0.06%,231.06,0.59,0.25%
-MLM,Martin Marietta Materials,0.06%,567.67,1.64,0.29%
-AIG,"American International Group, Inc.",0.06%,77.83,0.39,0.51%
-CBRE,"CBRE GROUP, INC.",0.06%,140.0,0.19,0.14%
-CCL,Carnival Corporation Ltd.,0.06%,29.93,-0.59,-1.92%
-WDAY,"Workday, Inc. Class A Common Stock",0.06%,166.35,-0.69,-0.41%
-TTWO,Take-Two Interactive Software Inc,0.06%,209.75,-1.5,-0.71%
-SYY,Sysco Holdings Corporation,0.06%,79.58,1.0,1.27%
-CBOE,"Cboe Global Markets, Inc.",0.06%,375.1,1.73,0.46%
-NTAP,"NetApp, Inc",0.06%,199.95,-6.23,-3.02%
-CCI,Crown Castle Inc.,0.06%,91.75,-0.14,-0.15%
-WEC,"WEC Energy Group, Inc.",0.06%,117.9,0.04,0.03%
-PRU,"Prudential Financial, Inc.",0.06%,111.98,0.68,0.61%
-PEG,Public Service Enterprise Group Incorporated,0.06%,75.51,-0.07,-0.09%
-CIEN,Ciena Corporation,0.06%,265.17,-2.18,-0.81%
-VMC,Vulcan Materials Company(Holding Company),0.06%,290.5,4.26,1.49%
-EL,The Estee Lauder Companies Inc. Class A,0.06%,102.86,-1.21,-1.17%
-IBKR,"Interactive Brokers Group, Inc. Class A Common Stock",0.05%,81.71,-1.16,-1.40%
-MCHP,Microchip Technology Inc,0.05%,67.69,0.39,0.59%
-GEHC,GE HealthCare Technologies Inc. Common Stock,0.05%,80.35,0.72,0.90%
-HSY,The Hershey Company,0.05%,179.19,4.45,2.54%
-TER,"Teradyne, Inc. Common Stock",0.05%,228.31,7.96,3.61%
-ODFL,Old Dominion Freight Line,0.05%,171.69,-0.5,-0.29%
-AXON,"Axon Enterprise, Inc. Common Stock",0.05%,432.5,-8.03,-1.82%
-UAL,"United Airlines Holdings, Inc. Common Stock",0.05%,108.14,-0.16,-0.14%
-DHI,D.R. Horton Inc.,0.05%,131.13,-0.36,-0.27%
-SN,"SharkNinja, Inc.",0.05%,248.51,2.58,1.05%
-ILMN,Illumina Inc,0.05%,230.01,-2.74,-1.18%
-IRM,Iron Mountain Inc.,0.05%,115.25,-0.31,-0.27%
-ZTS,ZOETIS INC.,0.05%,84.16,-0.19,-0.23%
-HIG,"The Hartford Insurance Group, Inc.",0.05%,127.8,-1.48,-1.14%
-RMD,ResMed Inc.,0.05%,241.52,-1.69,-0.69%
-ACGL,Arch Capital Group Ltd,0.05%,103.73,0.42,0.40%
-MTD,Mettler-Toledo International,0.05%,1686.7,-5.82,-0.34%
-EXR,"Extra Space Storage, Inc.",0.05%,159.07,-0.06,-0.03%
-PCG,PG&E Corporation,0.05%,14.96,-0.05,-0.37%
-WTW,Willis Towers Watson Public Limited Company Ordinary Shares,0.05%,356.26,0.57,0.16%
-IR,Ingersoll Rand Inc. Common Stock,0.05%,85.31,-0.1,-0.12%
-ROIV,Roivant Sciences Ltd. Common Shares,0.05%,43.95,0.33,0.76%
-FLEX,Flex Ltd. Ordinary Shares,0.05%,86.09,0.78,0.92%
-STLD,Steel Dynamics Inc,0.05%,222.09,-0.67,-0.30%
-CNC,Centene Corporation,0.05%,63.62,-0.73,-1.13%
-TDY,Teledyne Technologies Incorporated,0.05%,683.76,16.51,2.47%
-DG,Dollar General Corp.,0.05%,144.07,4.56,3.27%
-LH,Labcorp Holdings Inc.,0.05%,382.61,1.34,0.35%
-AWK,"American Water Works Company, Inc",0.05%,154.43,0.64,0.41%
-VRSN,VeriSign Inc,0.05%,342.06,-0.31,-0.09%
-JBL,Jabil Inc.,0.05%,297.82,-3.12,-1.04%
-CPAY,"Corpay, Inc.",0.04%,473.72,2.87,0.61%
-AEE,Ameren Corporation,0.04%,109.36,-0.37,-0.34%
-EME,"EMCOR Group, Inc.",0.04%,690.27,0.18,0.03%
-DXCM,"DexCom, Inc.",0.04%,80.88,-0.74,-0.91%
-DGX,Quest Diagnostics Inc.,0.04%,273.02,1.81,0.67%
-ADM,Archer Daniels Midland Company,0.04%,62.83,0.94,1.52%
-ARES,Ares Management Corporation Class A Common Stock,0.04%,131.13,-1.18,-0.89%
-CPRT,Copart Inc,0.04%,33.95,-0.2,-0.57%
-RJF,"Raymond James Financial, Inc.",0.04%,154.22,-0.66,-0.43%
-EQT,EQT CORP,0.04%,47.02,-1.73,-3.55%
-ECHO,EchoStar Corporation,0.04%,100.7,-2.19,-2.13%
-KHC,The Kraft Heinz Company,0.04%,24.7,0.13,0.55%
-HPQ,HP Inc.,0.04%,32.78,-0.16,-0.49%
-VLTO,Veralto Corporation,0.04%,117.88,0.23,0.20%
-DTE,DTE Energy Company,0.04%,137.5,-0.29,-0.21%
-CASY,Casey's General Stores Inc,0.04%,774.79,-8.94,-1.14%
-DLTR,Dollar Tree Inc.,0.04%,153.68,6.37,4.32%
-ATO,Atmos Energy Corporation,0.04%,166.78,-0.16,-0.10%
-NTRS,Northern Trust Corp,0.04%,156.56,0.02,0.01%
-WRB,W.R. Berkley Corporation,0.04%,75.16,0.3,0.40%
-DRI,"Darden Restaurants, Inc.",0.04%,245.99,1.13,0.46%
-CINF,Cincinnati Financial Corp,0.04%,181.13,0.57,0.32%
-EXPE,"Expedia Group, Inc. Common Stock",0.04%,233.38,-2.5,-1.06%
-VRSK,"Verisk Analytics, Inc. Common Stock",0.04%,215.03,-0.41,-0.19%
-MTB,M&T Bank Corp.,0.04%,190.95,-1.12,-0.58%
-CTSH,Cognizant Technology Solutions,0.04%,61.06,0.42,0.70%
-HBAN,Huntington Bancshares Inc,0.04%,13.48,-0.11,-0.77%
-OTIS,Otis Worldwide Corporation,0.04%,71.36,0.02,0.02%
-CNP,"CenterPoint Energy, Inc.",0.04%,40.8,-0.04,-0.09%
-TWLO,Twilio Inc.,0.04%,174.19,-2.03,-1.15%
-ON,ON Semiconductor Corp,0.04%,69.04,0.05,0.08%
-FISV,"Fiserv, Inc. Common Stock",0.04%,50.51,-0.14,-0.28%
-FE,FirstEnergy Corp.,0.04%,45.83,0.03,0.07%
-DOV,Dover Corporation,0.04%,201.46,5.27,2.69%
-VICI,VICI Properties Inc. Common Stock,0.04%,24.27,0.18,0.77%
-ES,Eversource Energy,0.04%,70.16,-0.15,-0.21%
-WST,"West Pharmaceutical Services, Inc.",0.04%,378.96,-4.6,-1.20%
-EXPD,"Expeditors International of Washington, Inc.",0.04%,203.79,0.88,0.44%
-COIN,"Coinbase Global, Inc. Class A Common Stock",0.04%,98.47,-3.25,-3.20%
-TPR,"Tapestry, Inc. Common Stock",0.04%,132.09,2.22,1.71%
-HAL,Halliburton Company,0.04%,31.23,0.21,0.69%
-FFIV,"F5, Inc. Common Stock",0.04%,448.05,-2.05,-0.46%
-PPG,"PPG Industries, Inc.",0.04%,115.35,-1.63,-1.39%
-CHD,"Church & Dwight Co., Inc.",0.04%,107.5,-3.25,-2.93%
-PPL,PPL Corporation,0.04%,33.55,0.09,0.26%
-ULTA,"Ulta Beauty, Inc. Common Stock",0.04%,601.12,-11.34,-1.85%
-EIX,Edison International,0.04%,65.09,0.25,0.39%
-OMC,Omnicom Group Inc.,0.04%,90.5,-0.75,-0.82%
-BRO,"Brown & Brown, Inc.",0.04%,74.34,0.14,0.19%
-STE,STERIS plc,0.04%,251.16,-1.24,-0.49%
-GPN,"Global Payments, Inc.",0.04%,89.95,-0.38,-0.42%
-CDW,CDW Corporation,0.03%,188.71,0.65,0.35%
-CFG,"Citizens Financial Group, Inc.",0.03%,55.76,-0.16,-0.29%
-INCY,Incyte Genomics Inc,0.03%,113.99,-0.95,-0.83%
-HUBB,Hubbell Incorporated,0.03%,439.21,-5.61,-1.26%
-LVS,Las Vegas Sands Corp.,0.03%,36.87,0.26,0.71%
-NRG,"NRG Energy, Inc.",0.03%,110.0,0.55,0.50%
-Q,"Qnity Electronics, Inc.",0.03%,108.96,1.29,1.20%
-RL,Ralph Lauren Corporation,0.03%,384.65,3.83,1.01%
-XYL,Xylem Inc,0.03%,98.45,-0.06,-0.06%
-VTRS,Viatris Inc. Common Stock,0.03%,19.43,-0.15,-0.79%
-STZ,"Constellation Brands, Inc.",0.03%,131.27,-2.62,-1.96%
-CMS,CMS Energy Corporation,0.03%,70.75,-0.2,-0.28%
-BR,Broadridge Financial Solutions Inc,0.03%,195.56,-2.75,-1.38%
-TSN,"Tyson Foods, Inc.",0.03%,63.92,0.24,0.38%
-RDDT,"Reddit, Inc.",0.03%,112.33,-2.94,-2.55%
-L,Loews Corporation,0.03%,106.28,-0.08,-0.08%
-PTC,"PTC, INC",0.03%,196.94,0.0,0.00%
-CHTR,Charter Comm Inc Del CL A New,0.03%,184.8,0.33,0.18%
-LUV,Southwest Airlines Co.,0.03%,43.2,-0.45,-1.04%
-PFG,"Principal Financial Group, Inc.",0.03%,99.39,-0.09,-0.10%
-NI,NiSource Inc.,0.03%,43.7,0.05,0.11%
-PHM,"Pultegroup, Inc.",0.03%,113.39,-0.54,-0.47%
-RF,Regions Financial Corp.,0.03%,24.54,-0.02,-0.06%
-PKG,Packaging Corp of America,0.03%,232.59,-0.29,-0.13%
-SW,Smurfit Westrock plc,0.03%,39.43,0.26,0.66%
-WSM,"Williams-Sonoma, Inc.",0.03%,176.33,-0.75,-0.43%
-JBHT,JB Hunt Transport Services Inc,0.03%,221.1,-3.22,-1.44%
-SBAC,SBA Communications Corp,0.03%,195.94,3.38,1.75%
-EFX,"Equifax, Incorporated",0.03%,174.32,1.16,0.67%
-DD,"DuPont de Nemours, Inc. Common Stock",0.03%,153.51,1.64,1.08%
-TROW,T Rowe Price Group Inc,0.03%,94.84,-0.28,-0.29%
-ZBH,"Zimmer Biomet Holdings, Inc.",0.03%,106.05,-0.58,-0.55%
-FOXA,Fox Corporation Class A Common Stock,0.03%,73.81,-0.31,-0.42%
-BBY,"Best Buy Company, Inc.",0.03%,95.1,2.45,2.64%
-SYF,SYNCHRONY FINANCIAL,0.03%,63.64,-0.47,-0.73%
-EVRG,"Evergy, Inc.",0.03%,84.5,-0.12,-0.14%
-IFF,International Flavors & Fragrances Inc.,0.03%,78.56,-0.25,-0.32%
-FOX,Fox Corporation Class B Common Stock,0.03%,65.86,-0.31,-0.46%
-GEN,Gen Digital Inc. Common Stock,0.03%,32.75,-0.07,-0.22%
-TPL,Texas Pacific Land Corporation,0.03%,280.83,1.66,0.60%
-FTV,Fortive Corporation,0.03%,65.03,-0.02,-0.02%
-TSCO,Tractor Supply Co,0.03%,37.22,0.69,1.88%
-DOW,Dow Inc.,0.03%,26.6,0.54,2.07%
-KEY,KeyCorp,0.03%,18.16,-0.01,-0.06%
-AMCR,Amcor plc Ordinary Shares,0.03%,41.46,0.07,0.17%
-EXE,Expand Energy Corporation Common Stock,0.03%,81.66,-4.48,-5.21%
-SWKS,Skyworks Solutions Inc,0.03%,79.42,0.98,1.25%
-FDXF,"FedEx Freight Holding Company, Inc.",0.03%,124.75,0.01,0.01%
-ROL,"Rollins, Inc.",0.03%,38.71,0.04,0.10%
-LNT,Alliant Energy Corporation Common Stock,0.03%,71.22,-0.09,-0.12%
-SNA,Snap-on Incorporated,0.03%,353.64,1.33,0.38%
-ESS,"Essex Property Trust, Inc",0.03%,282.03,-0.07,-0.02%
-NDSN,Nordson Corp,0.03%,324.72,-1.73,-0.53%
-RVTY,"Revvity, Inc.",0.03%,158.07,-0.48,-0.30%
-SMCI,"Super Micro Computer, Inc. Common Stock",0.03%,26.7,-0.98,-3.54%
-CRL,"Charles River Laboratories International, Inc.",0.03%,361.16,0.88,0.24%
-J,Jacobs Solutions Inc.,0.03%,147.54,-0.03,-0.02%
-CHRW,"C.H. Robinson Worldwide, Inc.",0.03%,147.44,0.1,0.07%
-BG,Bunge Global SA,0.03%,88.83,1.02,1.17%
-BALL,Ball Corporation,0.03%,65.3,0.52,0.81%
-LDOS,"Leidos Holdings, Inc.",0.03%,139.23,-0.4,-0.29%
-IEX,IDEX Corporation,0.03%,230.59,-0.83,-0.36%
-AKAM,Akamai Technologies Inc,0.02%,117.34,-1.25,-1.05%
-GIS,"General Mills, Inc.",0.02%,31.43,0.5,1.62%
-KIM,Kimco Realty Corp.,0.02%,25.09,0.05,0.18%
-HST,"Host Hotels & Resorts, Inc.",0.02%,24.23,0.25,1.02%
-TKO,"TKO Group Holdings, Inc.",0.02%,226.35,-0.7,-0.31%
-GPC,Genuine Parts Company,0.02%,118.67,-0.84,-0.70%
-IP,International Paper Co.,0.02%,30.75,0.65,2.15%
-INVH,Invitation Homes Inc. Common Stock,0.02%,28.21,-0.08,-0.28%
-CF,"CF Industries Holding, Inc.",0.02%,111.09,0.38,0.34%
-TYL,"Tyler Technologies, Inc.",0.02%,408.56,-0.69,-0.17%
-BEN,"Franklin Templeton, Inc.",0.02%,31.57,0.18,0.57%
-FSLR,"First Solar, Inc.",0.02%,150.01,0.23,0.16%
-ZBRA,Zebra Technologies Corporation,0.02%,333.65,7.73,2.37%
-LYB,LyondellBasell Industries N.V. Class A,0.02%,47.45,0.32,0.68%
-LEN,Lennar Corporation Class A,0.02%,64.23,1.07,1.70%
-SWK,"Stanley Black & Decker, Inc.",0.02%,102.52,0.34,0.34%
-HAS,"Hasbro, Inc.",0.02%,108.8,1.27,1.18%
-ALLE,Allegion Public Limited Company,0.02%,179.09,-3.67,-2.01%
-EG,"Everest Group, Ltd.",0.02%,405.67,2.42,0.60%
-SOLV,Solventum Corporation,0.02%,88.5,-1.73,-1.92%
-AIZ,"Assurant, Inc.",0.02%,305.63,0.22,0.07%
-MAS,Masco Corporation,0.02%,77.44,-0.18,-0.23%
-MAA,"Mid-America Apartment Communities, Inc.",0.02%,125.75,2.21,1.79%
-DOC,"Healthpeak Properties, Inc.",0.02%,20.93,-0.06,-0.31%
-GNRC,GENERAC HOLDINGS INC,0.02%,242.96,3.41,1.43%
-APA,APA Corporation Common Stock,0.02%,42.2,0.3,0.70%
-WY,Weyerhaeuser Company,0.02%,19.47,0.11,0.57%
-TXT,"Textron, Inc.",0.02%,82.69,0.28,0.33%
-SJM,The J.M. Smucker Company,0.02%,130.74,0.81,0.62%
-BAX,Baxter International Inc.,0.02%,26.42,-0.01,-0.03%
-FICO,Fair Isaac Corporation,0.02%,635.1,-0.07,-0.01%
-ERIE,Erie Indemnity Co,0.02%,254.81,0.77,0.30%
-REG,Regency Centers Corporation,0.02%,72.12,-1.45,-1.97%
-TRMB,Trimble Inc. Common Stock,0.02%,57.45,-0.84,-1.43%
-FIS,"Fidelity National Information Services, Inc.",0.02%,25.23,0.22,0.88%
-MKC,"McCormick & Company, Incorporated Non-VTG CS",0.02%,48.23,0.14,0.29%
-AVY,Avery Dennison Corp.,0.02%,170.1,-5.94,-3.37%
-NVR,"NVR, Inc.",0.02%,4852.5,-4.71,-0.10%
-CSGP,CoStar Group Inc,0.02%,31.83,-0.33,-1.03%
-BF.B,Brown-Forman Corporation Class B,0.02%,27.68,-0.07,-0.24%
-GDDY,GoDaddy Inc,0.02%,104.42,-0.74,-0.71%
-HII,"Huntington Ingalls Industries, Inc.",0.02%,320.3,-1.88,-0.58%
-CLX,Clorox Company,0.02%,104.04,-1.8,-1.70%
-DPZ,Domino's Pizza Inc.,0.02%,380.18,1.56,0.41%
-IVZ,Invesco LTD,0.02%,27.97,-0.33,-1.17%
-UDR,"UDR, Inc.",0.02%,38.65,-0.06,-0.16%
-LII,Lennox International Inc.,0.02%,356.04,-0.54,-0.15%
-PNW,Pinnacle West Capital Corporation,0.02%,100.0,0.23,0.23%
-JKHY,Henry (Jack) & Associates,0.02%,159.61,0.81,0.51%
-IT,"Gartner, Inc.",0.02%,176.05,0.8,0.46%
-UHS,"Universal Health Services, Inc. Class B",0.02%,191.48,-6.57,-3.32%
-FDS,Factset Research Systems,0.02%,312.4,1.96,0.63%
-COO,"The Cooper Companies, Inc. Common Stock",0.02%,58.55,-0.52,-0.87%
-GL,Globe Life Inc.,0.02%,142.92,0.04,0.03%
-PNR,Pentair plc,0.02%,67.42,0.85,1.27%
-LULU,lululemon athletica inc.,0.02%,98.72,2.54,2.65%
-HRL,Hormel Foods Corporation,0.02%,18.96,0.23,1.25%
-DVA,DaVita Inc.,0.02%,165.53,0.36,0.21%
-ALGN,Align Technology Inc,0.02%,146.5,-0.73,-0.50%
-BXP,"BXP, Inc.",0.02%,64.44,0.59,0.93%
-CPT,Camden Property Trust,0.02%,101.96,0.2,0.20%
-DECK,Deckers Outdoor Corp,0.01%,74.98,-1.39,-1.82%
-PODD,Insulet Corporation,0.01%,141.73,-2.17,-1.51%
-ALB,Albemarle Corporation,0.01%,82.64,-0.07,-0.09%
-NWSA,News Corporation Class A Common Stock,0.01%,26.8,-0.07,-0.26%
-FRT,Federal Realty Investment Trust,0.01%,111.0,0.6,0.54%
-HSIC,Henry Schein Inc,0.01%,85.99,-0.54,-0.62%
-MGM,MGM RESORTS INTERNATIONAL,0.01%,33.11,-0.15,-0.45%
-WYNN,Wynn Resorts Ltd,0.01%,80.83,-0.04,-0.05%
-AOS,A.O. Smith Corporation,0.01%,61.67,0.03,0.06%
-NCLH,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,0.01%,17.89,-0.56,-3.03%
-APTV,Aptiv PLC,0.01%,37.78,0.2,0.53%
-NWS,News Corporation Class B Common Stock,0.01%,30.5,0.08,0.28%
+AAPL,Apple Inc.,7.40%,343.43,-0.33,-0.10%
+MSFT,Microsoft Corp,5.08%,461.7,-2.03,-0.44%
+NVDA,Nvidia Corp,4.97%,139.79,-2.06,-1.45%
+AMZN,Amazon.Com Inc,4.39%,273.91,-0.13,-0.05%
+AVGO,Broadcom Inc. Common Stock,2.82%,398.81,-5.31,-1.31%
+META,"Meta Platforms, Inc. Class A Common Stock",2.73%,721.65,-7.46,-1.02%
+GOOGL,Alphabet Inc. Class A Common Stock,2.68%,286.15,-4.01,-1.38%
+GOOG,Alphabet Inc. Class C Capital Stock,2.50%,282.36,-3.4,-1.19%
+TSLA,"Tesla, Inc. Common Stock",2.25%,384.62,-1.21,-0.31%
+BRK.B,BERKSHIRE HATHAWAY Class B,1.86%,590.78,1.59,0.27%
+LLY,Eli Lilly & Co.,1.78%,1351.12,4.88,0.36%
+WMT,Walmart Inc. Common Stock,1.46%,124.43,0.1,0.08%
+V,VISA Inc.,1.24%,446.98,-0.1,-0.02%
+JPM,JPMorgan Chase & Co.,1.23%,311.39,-0.03,-0.01%
+MU,"Micron Technology, Inc.",1.20%,712.18,-34.08,-4.57%
+AMD,Advanced Micro Devices,1.17%,477.19,-6.94,-1.43%
+XOM,ExxonMobil Holdings Corporation,0.99%,162.96,1.56,0.97%
+JNJ,Johnson & Johnson,0.93%,259.54,0.41,0.16%
+MA,Mastercard Incorporated,0.88%,684.52,2.51,0.37%
+CSCO,"Cisco Systems, Inc. Common Stock (DE)",0.79%,135.12,2.92,2.21%
+ABBV,ABBVIE INC.,0.77%,295.15,1.94,0.66%
+PLTR,Palantir Technologies Inc. Class A Common Stock,0.74%,208.19,1.37,0.66%
+COST,Costco Wholesale Corp,0.69%,1056.33,3.25,0.31%
+CVX,Chevron Corporation,0.62%,215.01,1.8,0.84%
+PANW,"Palo Alto Networks, Inc. Common Stock",0.62%,508.53,8.42,1.68%
+KO,Coca-Cola Company,0.60%,94.66,-0.2,-0.22%
+PG,Procter & Gamble Company,0.60%,175.27,-0.08,-0.05%
+GE,GE Aerospace,0.54%,353.84,-5.39,-1.50%
+ORCL,Oracle Corp,0.53%,115.22,-2.49,-2.12%
+MRK,"Merck & Co., Inc.",0.50%,138.15,-0.07,-0.05%
+HD,"Home Depot, Inc.",0.49%,330.06,-1.49,-0.45%
+BAC,Bank of America Corporation,0.48%,47.22,-0.01,-0.03%
+UNH,UNITEDHEALTH GROUP INCORPORATED (Delaware),0.47%,353.96,-1.25,-0.35%
+INTC,Intel Corp,0.45%,57.47,-0.97,-1.66%
+ANET,Arista Networks,0.44%,233.46,-1.23,-0.52%
+PM,Philip Morris International Inc.,0.43%,185.45,-0.25,-0.13%
+RTX,RTX Corporation,0.42%,209.09,-1.16,-0.55%
+CRWD,"CrowdStrike Holdings, Inc. Class A Common Stock",0.40%,262.61,3.33,1.28%
+TMO,"Thermo Fisher Scientific, Inc.",0.40%,727.5,0.25,0.03%
+IBM,International Business Machines Corporation,0.40%,284.77,2.98,1.06%
+CAT,Caterpillar Inc.,0.40%,585.26,-1.05,-0.18%
+TXN,Texas Instruments Incorporated,0.39%,291.3,-3.89,-1.32%
+MS,Morgan Stanley,0.39%,167.11,-0.84,-0.50%
+NFLX,NetFlix Inc,0.38%,63.1,-1.5,-2.32%
+AMGN,Amgen Inc,0.38%,476.99,2.16,0.45%
+WFC,Wells Fargo & Co.,0.35%,79.45,-0.16,-0.19%
+AMAT,Applied Materials Inc,0.35%,296.47,-7.52,-2.47%
+GS,Goldman Sachs Group Inc.,0.35%,813.98,-3.39,-0.42%
+LIN,Linde plc Ordinary Share,0.35%,511.34,1.07,0.21%
+DIS,The Walt Disney Company,0.34%,135.66,0.35,0.26%
+LRCX,Lam Research Corp,0.34%,181.16,-4.77,-2.57%
+DELL,Dell Technologies Inc.,0.33%,358.82,1.19,0.33%
+GEV,GE Vernova Inc.,0.32%,810.37,-5.72,-0.70%
+VZ,Verizon Communications,0.32%,51.49,0.16,0.32%
+GILD,Gilead Sciences Inc,0.30%,165.71,0.11,0.06%
+AXP,American Express Company,0.30%,306.14,-0.72,-0.24%
+MCD,McDonald's Corporation,0.30%,289.72,1.91,0.67%
+APH,Amphenol Corporation,0.29%,78.52,-0.48,-0.60%
+PEP,"PepsiCo, Inc.",0.29%,141.99,0.65,0.46%
+WELL,Welltower Inc.,0.29%,263.57,-1.73,-0.65%
+ABT,Abbott Laboratories,0.27%,107.01,-0.51,-0.47%
+C,Citigroup Inc.,0.27%,111.65,-0.4,-0.36%
+TMUS,"T-Mobile US, Inc.",0.27%,171.65,0.4,0.23%
+KLAC,KLA Corporation Common Stock,0.27%,139.16,-2.6,-1.83%
+NEE,"NextEra Energy, Inc.",0.26%,84.19,0.05,0.07%
+BLK,"Blackrock, Inc.",0.26%,1137.58,-3.95,-0.35%
+UNP,Union Pacific Corp.,0.26%,293.15,0.23,0.08%
+QCOM,Qualcomm Inc,0.26%,162.54,-1.87,-1.14%
+ADI,"Analog Devices, Inc.",0.26%,357.85,-4.58,-1.26%
+DE,Deere & Company,0.25%,637.71,-1.57,-0.25%
+DHR,Danaher Corporation,0.25%,239.52,0.42,0.18%
+COP,ConocoPhillips,0.24%,139.54,1.91,1.38%
+T,AT&T Inc.,0.24%,24.45,-0.04,-0.14%
+SCHW,The Charles Schwab Corporation,0.24%,95.08,-0.12,-0.13%
+APP,Applovin Corporation Class A Common Stock,0.24%,494.12,-4.94,-0.99%
+TJX,"TJX Companies, Inc. (The)",0.23%,141.3,0.56,0.40%
+FTNT,"Fortinet, Inc.",0.23%,207.57,4.78,2.36%
+PFE,Pfizer Inc.,0.23%,26.71,-0.01,-0.02%
+ISRG,Intuitive Surgical Inc.,0.22%,431.79,-4.61,-1.06%
+LMT,Lockheed Martin Corp.,0.21%,627.75,4.14,0.66%
+MRVL,"Marvell Technology, Inc. Common Stock",0.21%,159.5,-2.41,-1.49%
+CB,Chubb Limited,0.21%,365.31,1.52,0.42%
+STX,Seagate Technology Holdings PLC Ordinary Shares (Ireland),0.21%,603.93,-2.58,-0.43%
+SPGI,S&P Global Inc.,0.20%,470.8,0.2,0.04%
+ACN,Accenture PLC,0.20%,230.72,3.3,1.45%
+PGR,Progressive Corporation,0.20%,231.99,0.89,0.39%
+VRTX,Vertex Pharmaceuticals Inc,0.20%,520.99,-1.52,-0.29%
+WDC,Western Digital Corp.,0.20%,352.32,-6.15,-1.72%
+ETN,"Eaton Corporation, plc Ordinary Shares",0.19%,333.56,-2.51,-0.75%
+MO,"Altria Group, Inc.",0.19%,77.78,0.22,0.28%
+MCK,McKesson Corporation,0.19%,1108.63,10.13,0.92%
+BA,Boeing Company,0.19%,160.8,-0.94,-0.58%
+ADP,Automatic Data Processing,0.19%,320.97,1.72,0.54%
+PLD,"PROLOGIS, INC.",0.19%,131.79,-1.42,-1.06%
+CRM,"Salesforce, Inc.",0.18%,155.86,-0.17,-0.11%
+LOW,Lowe's Companies Inc.,0.18%,219.84,0.12,0.05%
+SBUX,Starbucks Corp,0.18%,107.91,0.02,0.02%
+PH,Parker-Hannifin Corporation,0.18%,957.62,-0.55,-0.06%
+UBER,"Uber Technologies, Inc.",0.18%,58.92,-1.94,-3.19%
+CME,CME Group Inc.,0.17%,323.72,1.86,0.58%
+BMY,Bristol-Myers Squibb Co.,0.17%,56.48,-0.45,-0.79%
+MDT,Medtronic plc,0.17%,93.41,-0.15,-0.16%
+SYK,Stryker Corporation,0.17%,296.01,-3.23,-1.08%
+BKNG,Booking Holdings Inc. Common Stock,0.16%,148.87,-2.72,-1.79%
+NEM,Newmont Corporation,0.16%,106.49,-1.49,-1.38%
+SO,The Southern Company,0.16%,94.2,-0.23,-0.24%
+REGN,Regeneron Pharmaceuticals Inc,0.16%,1050.81,10.81,1.04%
+HCA,"HCA Healthcare, Inc.",0.16%,511.9,-1.92,-0.37%
+ABNB,"Airbnb, Inc. Class A Common Stock",0.16%,181.68,-0.76,-0.42%
+EQIX,"Equinix, Inc. Common Stock REIT",0.16%,1073.41,-4.24,-0.39%
+VLO,Valero Energy Corporation,0.16%,377.43,11.36,3.10%
+MAR,Marriott International Class A Common Stock,0.16%,407.4,1.28,0.32%
+CVS,CVS HEALTH CORPORATION,0.15%,80.51,0.52,0.65%
+GD,General Dynamics Corporation,0.15%,380.75,0.14,0.04%
+MRSH,Marsh,0.15%,215.62,0.88,0.41%
+MPC,MARATHON PETROLEUM CORPORATION,0.15%,376.23,10.85,2.97%
+COF,Capital One Financial,0.15%,169.67,-1.66,-0.97%
+PSX,PHILLIPS 66,0.15%,261.56,7.59,2.99%
+MRNA,"Moderna, Inc. Common Stock",0.15%,251.89,17.07,7.27%
+ICE,Intercontinental Exchange Inc.,0.15%,182.3,0.26,0.14%
+PWR,"Quanta Services, Inc.",0.15%,668.96,-0.18,-0.03%
+DUK,Duke Energy Corporation,0.15%,129.0,-0.1,-0.08%
+HWM,Howmet Aerospace Inc.,0.15%,248.27,-1.15,-0.46%
+UPS,"United Parcel Service, Inc. Class B",0.15%,115.89,0.5,0.44%
+SNDK,Sandisk Corporation Common Stock,0.15%,86.59,-1.11,-1.27%
+MMM,3M Company,0.15%,190.23,0.9,0.48%
+CEG,Constellation Energy Corporation Common Stock,0.14%,277.94,2.88,1.05%
+CMCSA,Comcast Corp,0.14%,27.48,-0.05,-0.16%
+WM,"Waste Management, Inc.",0.14%,243.45,0.47,0.19%
+BNY,Bank of New York Mellon Corporation,0.14%,141.81,-0.24,-0.17%
+MSI,"Motorola Solutions, Inc. New",0.14%,572.82,3.02,0.53%
+AMT,American Tower Corporation,0.14%,201.5,-2.84,-1.39%
+WMB,Williams Companies Inc.,0.14%,74.4,0.19,0.25%
+CSX,CSX Corporation,0.14%,50.01,0.19,0.37%
+CTAS,Cintas Corp,0.14%,231.41,1.91,0.83%
+GLW,Corning Incorporated,0.13%,105.67,-1.4,-1.31%
+BX,Blackstone Inc.,0.13%,114.88,-0.37,-0.32%
+EMR,Emerson Electric Co.,0.13%,164.84,0.07,0.04%
+MNST,Monster Beverage Corporation,0.13%,44.14,-0.21,-0.47%
+ECL,"Ecolab, Inc.",0.13%,306.23,-0.07,-0.02%
+TT,Trane Technologies plc,0.13%,391.5,-2.3,-0.58%
+ELV,"Elevance Health, Inc.",0.13%,394.51,4.38,1.12%
+JCI,Johnson Controls International plc,0.13%,141.45,-0.58,-0.41%
+MCO,Moody's Corporation,0.12%,482.35,-3.75,-0.77%
+KKR,KKR & Co. Inc.,0.12%,93.2,-0.74,-0.79%
+NOW,"SERVICENOW, INC.",0.12%,80.05,0.43,0.54%
+USB,U.S. Bancorp,0.12%,53.29,-0.18,-0.34%
+SHW,The Sherwin-Williams Company,0.12%,343.7,-1.07,-0.31%
+NOC,Northrop Grumman Corp.,0.12%,583.37,3.11,0.54%
+MDLZ,"Mondelez International, Inc. Class A",0.12%,64.33,0.01,0.01%
+RCL,Royal Caribbean Group,0.12%,303.51,1.18,0.39%
+PNC,PNC Financial Services Group,0.12%,203.35,0.22,0.11%
+ITW,Illinois Tool Works Inc.,0.12%,281.36,-1.18,-0.42%
+SNPS,Synopsys Inc,0.12%,418.3,-2.13,-0.51%
+ADBE,Adobe Inc.,0.12%,204.66,-2.59,-1.25%
+TRV,"The Travelers Companies, Inc.",0.12%,388.49,1.83,0.47%
+HLT,Hilton Worldwide Holdings Inc. Common Stock,0.12%,357.56,-0.79,-0.22%
+EOG,"EOG Resources, Inc.",0.12%,150.61,2.22,1.49%
+RSG,Republic Services Inc.,0.11%,252.0,1.19,0.48%
+GM,General Motors Company Common Stock,0.11%,90.54,-0.29,-0.32%
+CDNS,Cadence Design Systems,0.11%,277.21,-1.21,-0.43%
+DASH,"DoorDash, Inc. Class A Common Stock",0.11%,174.4,-0.82,-0.47%
+CL,Colgate-Palmolive Company,0.11%,95.63,-0.09,-0.10%
+KMI,"Kinder Morgan, Inc.",0.11%,34.08,0.32,0.93%
+NSC,Norfolk Southern Corp.,0.11%,334.9,0.27,0.08%
+HON,"Honeywell International, Inc.",0.11%,235.83,0.93,0.40%
+FDX,FedEx Corporation,0.11%,315.69,-0.27,-0.09%
+AJG,Arthur J. Gallagher & Co.,0.11%,288.22,0.46,0.16%
+TGT,Target Corporation,0.11%,161.88,-0.29,-0.18%
+FCX,Freeport-McMoran Inc.,0.11%,50.87,-0.6,-1.17%
+INTU,Intuit Inc,0.11%,276.49,-3.43,-1.23%
+ORLY,"O'Reilly Automotive, Inc.",0.11%,90.76,0.13,0.14%
+SPG,"Simon Property Group, Inc.",0.11%,224.32,0.23,0.10%
+TDG,TransDigm Group Incorporated,0.11%,1300.17,-4.02,-0.31%
+VRT,Vertiv Holdings Co Class A Common Stock,0.10%,183.57,-4.01,-2.14%
+DDOG,"Datadog, Inc. Class A Common Stock",0.10%,195.25,0.72,0.37%
+SLB,SLB Limited,0.10%,47.67,0.27,0.56%
+AON,Aon plc Class A,0.10%,331.0,0.74,0.22%
+CI,The Cigna Group,0.10%,266.32,0.87,0.33%
+URI,"United Rentals, Inc.",0.10%,1129.92,-7.08,-0.62%
+COR,"Cencora, Inc.",0.10%,367.37,2.01,0.55%
+MPWR,"Monolithic Power Systems, Inc.",0.10%,1420.84,-23.84,-1.65%
+AEP,"American Electric Power Company, Inc.",0.10%,126.38,-0.52,-0.41%
+APO,"Apollo Global Management, Inc.",0.10%,116.47,-1.54,-1.30%
+TRGP,Targa Resources Corp.,0.10%,319.28,3.67,1.16%
+NXPI,NXP Semiconductors N.V.,0.10%,268.8,-3.15,-1.16%
+GWW,"W.W. Grainger, Inc.",0.10%,1429.1,5.92,0.42%
+BSX,Boston Scientific Corp.,0.10%,45.98,-1.05,-2.24%
+APD,"Air Products & Chemicals, Inc.",0.10%,296.96,0.27,0.09%
+ALL,The Allstate Corporation,0.10%,264.94,1.2,0.45%
+CAH,"Cardinal Health, Inc.",0.10%,282.35,2.58,0.92%
+DLR,"Digital Realty Trust, Inc.",0.10%,171.94,-3.73,-2.13%
+LNG,Cheniere Energy Inc,0.10%,317.66,3.5,1.11%
+HOOD,"Robinhood Markets, Inc. Class A Common Stock",0.10%,72.01,-1.82,-2.46%
+HPE,Hewlett Packard Enterprise Company,0.10%,49.21,-0.71,-1.43%
+NDAQ,"Nasdaq, Inc. Common Stock",0.09%,115.2,0.69,0.60%
+NUE,Nucor Corporation,0.09%,282.88,4.22,1.52%
+ROST,Ross Stores Inc,0.09%,197.67,0.9,0.46%
+TEL,TE Connectivity plc,0.09%,219.15,-2.12,-0.96%
+KMB,Kimberly-Clark Corp.,0.09%,101.23,-1.66,-1.61%
+CMI,Cummins Inc.,0.09%,453.19,0.04,0.01%
+BE,Bloom Energy Corporation,0.09%,209.6,-4.54,-2.12%
+PSA,Public Storage,0.09%,324.87,-0.76,-0.23%
+EW,Edwards Lifesciences Corp,0.09%,105.23,-0.16,-0.15%
+OKE,"Oneok, Inc.",0.09%,95.32,0.75,0.79%
+FAST,Fastenal Co,0.09%,52.31,-0.21,-0.39%
+D,"Dominion Energy, Inc Common Stock",0.09%,67.13,-0.06,-0.08%
+CRH,CRH Public Limited Company,0.09%,87.98,-0.77,-0.87%
+MET,"MetLife, Inc.",0.09%,92.91,0.15,0.16%
+AFL,Aflac Inc.,0.09%,117.41,0.52,0.44%
+BDX,"Becton, Dickinson and Co.",0.09%,213.71,0.66,0.31%
+CVNA,Carvana Co.,0.09%,79.75,-0.17,-0.21%
+IDXX,Idexx Laboratories Inc,0.08%,727.02,-3.08,-0.42%
+O,Realty Income Corporation,0.08%,59.75,-0.35,-0.59%
+LITE,Lumentum Holdings Inc. Common Stock,0.08%,626.21,-7.33,-1.16%
+PCAR,Paccar Inc,0.08%,107.66,0.2,0.19%
+AME,"Ametek, Inc.",0.08%,241.27,-1.06,-0.44%
+GRMN,Garmin Ltd,0.08%,285.08,-1.35,-0.47%
+HONA,Honeywell Aerospace Inc. Common Stock,0.08%,172.54,-1.77,-1.01%
+DAL,"Delta Air Lines, Inc.",0.08%,83.03,-0.55,-0.66%
+HUM,Humana Inc.,0.08%,444.84,4.93,1.12%
+OXY,Occidental Petroleum Corporation,0.08%,53.3,0.24,0.44%
+VMRK,Vivmark Residential,0.08%,68.12,-0.35,-0.52%
+A,Agilent Technologies Inc.,0.08%,184.59,-0.25,-0.13%
+SRE,Sempra,0.08%,79.01,-0.16,-0.20%
+KEYS,"Keysight Technologies, Inc.",0.08%,303.17,-4.15,-1.35%
+TFC,Truist Financial Corporation,0.08%,42.72,-0.07,-0.16%
+XEL,"Xcel Energy, Inc.",0.08%,79.72,0.08,0.11%
+ETR,Entergy Corporation,0.08%,106.68,0.18,0.17%
+LHX,"L3Harris Technologies, Inc.",0.08%,273.54,0.23,0.08%
+DVN,Devon Energy Corporation,0.07%,44.09,0.68,1.55%
+F,Ford Motor Company,0.07%,12.51,-0.04,-0.36%
+VST,Vistra Corp.,0.07%,147.01,-0.98,-0.66%
+NKE,"Nike, Inc.",0.07%,33.51,-0.18,-0.55%
+FANG,"Diamondback Energy, Inc.",0.07%,176.33,1.32,0.76%
+AZO,"AutoZone, Inc.",0.07%,3071.09,16.08,0.53%
+COHR,Coherent Corp.,0.07%,247.75,-4.25,-1.69%
+BKR,Baker Hughes Company,0.07%,49.06,0.37,0.76%
+VTR,"Ventas, Inc.",0.07%,92.07,-0.34,-0.37%
+WAB,Wabtec Inc.,0.07%,289.03,-1.03,-0.35%
+KDP,Keurig Dr Pepper Inc.,0.07%,33.42,0.07,0.21%
+WAT,Waters Corp,0.07%,484.17,-0.89,-0.18%
+PYPL,"PayPal Holdings, Inc. Common Stock",0.07%,56.51,-0.3,-0.53%
+CMG,"Chipotle Mexican Grill, Inc.",0.07%,37.09,0.24,0.67%
+MSCI,"MSCI, Inc.",0.07%,653.52,1.23,0.19%
+FERG,Ferguson Enterprises Inc.,0.07%,241.35,-1.67,-0.69%
+LYV,Live Nation Entertainment Inc.,0.07%,194.54,-0.79,-0.40%
+EXC,Exelon Corporation,0.07%,44.08,-0.08,-0.19%
+ADSK,Autodesk Inc,0.07%,219.12,2.23,1.03%
+P,"Everpure, Inc.",0.07%,136.1,-1.66,-1.20%
+IQV,IQVIA Holdings Inc.,0.07%,275.61,0.21,0.08%
+VEEV,Veeva Systems Inc.,0.07%,276.44,-1.23,-0.44%
+ROP,"Roper Technologies, Inc. Common Stock",0.07%,457.12,2.37,0.52%
+BIIB,Biogen Inc. Common Stock,0.07%,305.28,1.66,0.55%
+VYLR,Vylor Inc.,0.07%,67.11,-0.48,-0.70%
+YUM,"Yum! Brands, Inc.",0.07%,165.41,-0.31,-0.19%
+ROK,"Rockwell Automation, Inc.",0.07%,403.85,-1.09,-0.27%
+XYZ,"Block, Inc.",0.07%,72.81,-1.98,-2.65%
+ED,"Consolidated Edison, Inc.",0.06%,117.77,-0.01,-0.01%
+SKYD,Skydance Corporation,0.06%,8.65,-0.27,-2.97%
+EBAY,eBay Inc,0.06%,98.8,1.33,1.37%
+RKT,"Rocket Companies, Inc.",0.06%,15.21,-0.42,-2.66%
+STT,State Street Corporation,0.06%,157.4,-1.35,-0.85%
+FITB,Fifth Third Bancorp,0.06%,47.05,-0.16,-0.33%
+OKTA,"Okta, Inc. Class A Common Stock",0.06%,242.85,11.88,5.14%
+AMP,"Ameriprise Financial, Inc.",0.06%,479.41,-3.05,-0.63%
+FIX,"Comfort Systems USA, Inc.",0.06%,1181.01,-5.02,-0.42%
+CARR,Carrier Global Corporation,0.06%,50.39,-0.25,-0.49%
+PAYX,Paychex Inc,0.06%,113.98,0.06,0.05%
+AIG,"American International Group, Inc.",0.06%,77.71,-0.12,-0.16%
+MLM,Martin Marietta Materials,0.06%,564.21,-2.29,-0.40%
+CCL,Carnival Corporation Ltd.,0.06%,29.82,-0.11,-0.35%
+CBRE,"CBRE GROUP, INC.",0.06%,139.07,-0.91,-0.65%
+KR,The Kroger Co.,0.06%,68.42,-1.08,-1.55%
+WDAY,"Workday, Inc. Class A Common Stock",0.06%,167.33,0.98,0.59%
+CBOE,"Cboe Global Markets, Inc.",0.06%,380.94,5.44,1.45%
+NTAP,"NetApp, Inc",0.06%,201.69,0.96,0.48%
+SYY,Sysco Holdings Corporation,0.06%,79.54,0.11,0.13%
+TTWO,Take-Two Interactive Software Inc,0.06%,207.82,-2.38,-1.13%
+CCI,Crown Castle Inc.,0.06%,91.0,-0.83,-0.91%
+WEC,"WEC Energy Group, Inc.",0.06%,117.62,-0.28,-0.24%
+PRU,"Prudential Financial, Inc.",0.06%,112.08,0.12,0.11%
+PEG,Public Service Enterprise Group Incorporated,0.06%,75.34,-0.16,-0.21%
+CIEN,Ciena Corporation,0.06%,264.64,-1.67,-0.63%
+IBKR,"Interactive Brokers Group, Inc. Class A Common Stock",0.05%,81.59,-0.23,-0.28%
+VMC,Vulcan Materials Company(Holding Company),0.05%,287.67,-0.46,-0.16%
+EL,The Estee Lauder Companies Inc. Class A,0.05%,101.82,-0.48,-0.47%
+MCHP,Microchip Technology Inc,0.05%,67.11,-0.93,-1.36%
+GEHC,GE HealthCare Technologies Inc. Common Stock,0.05%,79.82,-0.58,-0.73%
+HSY,The Hershey Company,0.05%,179.44,-0.81,-0.45%
+ODFL,Old Dominion Freight Line,0.05%,172.42,-0.19,-0.11%
+ILMN,Illumina Inc,0.05%,234.2,0.02,0.01%
+UAL,"United Airlines Holdings, Inc. Common Stock",0.05%,107.55,-0.55,-0.51%
+SN,"SharkNinja, Inc.",0.05%,247.76,-0.77,-0.31%
+DHI,D.R. Horton Inc.,0.05%,130.29,-0.92,-0.70%
+AXON,"Axon Enterprise, Inc. Common Stock",0.05%,426.49,-5.51,-1.28%
+HIG,"The Hartford Insurance Group, Inc.",0.05%,129.59,-0.29,-0.22%
+TER,"Teradyne, Inc. Common Stock",0.05%,220.05,-8.01,-3.51%
+IRM,Iron Mountain Inc.,0.05%,114.46,-1.41,-1.21%
+ACGL,Arch Capital Group Ltd,0.05%,103.53,-0.18,-0.17%
+RMD,ResMed Inc.,0.05%,239.15,-2.09,-0.87%
+MTD,Mettler-Toledo International,0.05%,1685.34,-1.52,-0.09%
+ZTS,ZOETIS INC.,0.05%,82.41,-1.92,-2.28%
+EXR,"Extra Space Storage, Inc.",0.05%,158.47,-0.53,-0.33%
+PCG,PG&E Corporation,0.05%,14.96,-0.03,-0.17%
+WTW,Willis Towers Watson Public Limited Company Ordinary Shares,0.05%,357.12,0.84,0.24%
+IR,Ingersoll Rand Inc. Common Stock,0.05%,84.88,-0.43,-0.50%
+STLD,Steel Dynamics Inc,0.05%,229.1,3.77,1.67%
+FLEX,Flex Ltd. Ordinary Shares,0.05%,87.83,2.48,2.91%
+CNC,Centene Corporation,0.05%,65.2,0.85,1.32%
+DG,Dollar General Corp.,0.05%,143.49,-0.93,-0.64%
+VRSN,VeriSign Inc,0.05%,348.18,4.81,1.40%
+LH,Labcorp Holdings Inc.,0.05%,382.9,0.29,0.08%
+ROIV,Roivant Sciences Ltd. Common Shares,0.05%,42.59,-1.27,-2.88%
+AWK,"American Water Works Company, Inc",0.05%,153.82,0.09,0.06%
+TDY,Teledyne Technologies Incorporated,0.05%,665.04,-1.66,-0.25%
+DXCM,"DexCom, Inc.",0.05%,81.68,-0.08,-0.10%
+JBL,Jabil Inc.,0.05%,296.39,-1.51,-0.51%
+AEE,Ameren Corporation,0.04%,109.21,-0.26,-0.24%
+EME,"EMCOR Group, Inc.",0.04%,688.22,-4.06,-0.59%
+DGX,Quest Diagnostics Inc.,0.04%,272.71,1.29,0.47%
+CPAY,"Corpay, Inc.",0.04%,468.5,-1.64,-0.35%
+ARES,Ares Management Corporation Class A Common Stock,0.04%,131.1,-0.03,-0.02%
+ADM,Archer Daniels Midland Company,0.04%,62.62,-0.12,-0.19%
+EQT,EQT CORP,0.04%,47.62,0.63,1.33%
+CPRT,Copart Inc,0.04%,34.01,0.05,0.14%
+ECHO,EchoStar Corporation,0.04%,101.24,1.32,1.32%
+RJF,"Raymond James Financial, Inc.",0.04%,152.69,-1.53,-0.99%
+KHC,The Kraft Heinz Company,0.04%,24.64,0.04,0.14%
+HPQ,HP Inc.,0.04%,32.84,0.13,0.41%
+CASY,Casey's General Stores Inc,0.04%,777.98,2.21,0.29%
+VLTO,Veralto Corporation,0.04%,117.91,0.03,0.03%
+DTE,DTE Energy Company,0.04%,137.03,-0.39,-0.29%
+ATO,Atmos Energy Corporation,0.04%,166.42,-0.38,-0.23%
+NTRS,Northern Trust Corp,0.04%,156.19,-0.32,-0.21%
+DLTR,Dollar Tree Inc.,0.04%,150.87,-2.71,-1.76%
+WRB,W.R. Berkley Corporation,0.04%,75.13,0.23,0.31%
+DRI,"Darden Restaurants, Inc.",0.04%,246.57,0.59,0.24%
+CINF,Cincinnati Financial Corp,0.04%,181.21,0.03,0.02%
+VRSK,"Verisk Analytics, Inc. Common Stock",0.04%,214.16,-0.84,-0.39%
+MTB,M&T Bank Corp.,0.04%,191.49,-0.35,-0.18%
+EXPE,"Expedia Group, Inc. Common Stock",0.04%,231.27,-2.08,-0.89%
+CTSH,Cognizant Technology Solutions,0.04%,61.34,0.28,0.46%
+OTIS,Otis Worldwide Corporation,0.04%,71.49,0.13,0.18%
+TWLO,Twilio Inc.,0.04%,175.43,1.2,0.69%
+HBAN,Huntington Bancshares Inc,0.04%,13.45,-0.03,-0.24%
+CNP,"CenterPoint Energy, Inc.",0.04%,40.65,-0.15,-0.38%
+FE,FirstEnergy Corp.,0.04%,45.88,-0.05,-0.12%
+FISV,"Fiserv, Inc. Common Stock",0.04%,50.31,-0.72,-1.40%
+VICI,VICI Properties Inc. Common Stock,0.04%,24.07,-0.18,-0.72%
+ES,Eversource Energy,0.04%,70.25,-0.16,-0.22%
+WST,"West Pharmaceutical Services, Inc.",0.04%,379.21,-1.15,-0.30%
+EXPD,"Expeditors International of Washington, Inc.",0.04%,204.16,0.45,0.22%
+TPR,"Tapestry, Inc. Common Stock",0.04%,134.06,3.22,2.46%
+ON,ON Semiconductor Corp,0.04%,67.47,-1.72,-2.49%
+DOV,Dover Corporation,0.04%,196.86,-0.32,-0.16%
+FFIV,"F5, Inc. Common Stock",0.04%,458.2,9.46,2.11%
+HAL,Halliburton Company,0.04%,31.48,0.31,0.98%
+PPG,"PPG Industries, Inc.",0.04%,117.04,-0.2,-0.17%
+CHD,"Church & Dwight Co., Inc.",0.04%,109.08,0.65,0.60%
+ULTA,"Ulta Beauty, Inc. Common Stock",0.04%,606.21,2.18,0.36%
+COIN,"Coinbase Global, Inc. Class A Common Stock",0.04%,95.94,-2.14,-2.18%
+PPL,PPL Corporation,0.04%,33.35,-0.15,-0.43%
+EIX,Edison International,0.04%,64.82,-0.16,-0.24%
+OMC,Omnicom Group Inc.,0.04%,91.16,0.56,0.62%
+BRO,"Brown & Brown, Inc.",0.04%,74.18,-0.15,-0.20%
+STE,STERIS plc,0.04%,249.19,-2.0,-0.80%
+GPN,"Global Payments, Inc.",0.03%,89.1,-0.87,-0.96%
+HUBB,Hubbell Incorporated,0.03%,444.98,-2.5,-0.56%
+CDW,CDW Corporation,0.03%,188.06,-0.62,-0.33%
+CFG,"Citizens Financial Group, Inc.",0.03%,55.67,-0.14,-0.24%
+INCY,Incyte Genomics Inc,0.03%,114.38,0.32,0.28%
+LVS,Las Vegas Sands Corp.,0.03%,36.62,-0.11,-0.31%
+Q,"Qnity Electronics, Inc.",0.03%,108.07,-1.63,-1.48%
+NRG,"NRG Energy, Inc.",0.03%,107.44,-0.28,-0.26%
+XYL,Xylem Inc,0.03%,98.05,-0.31,-0.32%
+BR,Broadridge Financial Solutions Inc,0.03%,197.72,0.3,0.15%
+STZ,"Constellation Brands, Inc.",0.03%,131.78,0.86,0.66%
+TSN,"Tyson Foods, Inc.",0.03%,64.55,0.47,0.73%
+VTRS,Viatris Inc. Common Stock,0.03%,19.39,0.02,0.08%
+RL,Ralph Lauren Corporation,0.03%,375.74,-8.22,-2.14%
+CMS,CMS Energy Corporation,0.03%,70.73,-0.25,-0.36%
+PTC,"PTC, INC",0.03%,196.98,0.03,0.02%
+L,Loews Corporation,0.03%,106.13,-0.14,-0.14%
+JBHT,JB Hunt Transport Services Inc,0.03%,226.7,0.36,0.16%
+PFG,"Principal Financial Group, Inc.",0.03%,99.2,-0.18,-0.18%
+NI,NiSource Inc.,0.03%,43.6,-0.13,-0.29%
+LUV,Southwest Airlines Co.,0.03%,42.69,-0.58,-1.34%
+CHTR,Charter Comm Inc Del CL A New,0.03%,182.51,-3.0,-1.62%
+PKG,Packaging Corp of America,0.03%,234.22,1.48,0.64%
+PHM,"Pultegroup, Inc.",0.03%,113.14,-0.67,-0.59%
+RF,Regions Financial Corp.,0.03%,24.48,-0.07,-0.31%
+RDDT,"Reddit, Inc.",0.03%,107.25,-4.83,-4.31%
+SW,Smurfit Westrock plc,0.03%,39.2,-0.12,-0.31%
+WSM,"Williams-Sonoma, Inc.",0.03%,174.25,-1.14,-0.65%
+DD,"DuPont de Nemours, Inc. Common Stock",0.03%,153.26,-0.22,-0.14%
+EFX,"Equifax, Incorporated",0.03%,172.44,-1.88,-1.08%
+FOXA,Fox Corporation Class A Common Stock,0.03%,74.15,0.31,0.43%
+TROW,T Rowe Price Group Inc,0.03%,94.19,-0.7,-0.73%
+ZBH,"Zimmer Biomet Holdings, Inc.",0.03%,105.16,-0.87,-0.82%
+BBY,"Best Buy Company, Inc.",0.03%,94.75,-0.23,-0.24%
+IFF,International Flavors & Fragrances Inc.,0.03%,78.96,0.32,0.41%
+EVRG,"Evergy, Inc.",0.03%,84.3,-0.2,-0.24%
+SBAC,SBA Communications Corp,0.03%,189.13,-3.75,-1.94%
+GEN,Gen Digital Inc. Common Stock,0.03%,33.28,0.72,2.23%
+FOX,Fox Corporation Class B Common Stock,0.03%,66.08,0.22,0.34%
+SYF,SYNCHRONY FINANCIAL,0.03%,62.75,-1.03,-1.62%
+TPL,Texas Pacific Land Corporation,0.03%,281.84,-0.29,-0.10%
+EXE,Expand Energy Corporation Common Stock,0.03%,83.92,1.56,1.90%
+DOW,Dow Inc.,0.03%,26.78,0.14,0.51%
+FTV,Fortive Corporation,0.03%,64.93,-0.11,-0.17%
+KEY,KeyCorp,0.03%,18.09,-0.06,-0.36%
+TSCO,Tractor Supply Co,0.03%,36.75,-0.23,-0.61%
+AMCR,Amcor plc Ordinary Shares,0.03%,41.19,-0.05,-0.13%
+ROL,"Rollins, Inc.",0.03%,38.97,0.26,0.66%
+SWKS,Skyworks Solutions Inc,0.03%,78.63,-0.39,-0.50%
+LNT,Alliant Energy Corporation Common Stock,0.03%,70.92,-0.3,-0.43%
+FDXF,"FedEx Freight Holding Company, Inc.",0.03%,122.96,-2.44,-1.95%
+SNA,Snap-on Incorporated,0.03%,353.06,-0.58,-0.17%
+NDSN,Nordson Corp,0.03%,324.1,0.52,0.16%
+ESS,"Essex Property Trust, Inc",0.03%,279.86,-2.17,-0.77%
+RVTY,"Revvity, Inc.",0.03%,157.95,-0.13,-0.08%
+AKAM,Akamai Technologies Inc,0.03%,121.96,4.67,3.98%
+SMCI,"Super Micro Computer, Inc. Common Stock",0.03%,26.35,-0.38,-1.44%
+CRL,"Charles River Laboratories International, Inc.",0.03%,360.16,-1.24,-0.34%
+LDOS,"Leidos Holdings, Inc.",0.03%,139.96,1.46,1.06%
+BALL,Ball Corporation,0.03%,65.55,0.25,0.38%
+CHRW,"C.H. Robinson Worldwide, Inc.",0.03%,146.5,-0.94,-0.64%
+IEX,IDEX Corporation,0.03%,231.27,0.3,0.13%
+BG,Bunge Global SA,0.03%,88.38,-0.71,-0.80%
+J,Jacobs Solutions Inc.,0.03%,145.25,-1.55,-1.06%
+KIM,Kimco Realty Corp.,0.02%,25.14,-0.0,-0.02%
+HST,"Host Hotels & Resorts, Inc.",0.02%,24.32,0.11,0.48%
+GIS,"General Mills, Inc.",0.02%,31.0,-0.36,-1.16%
+TYL,"Tyler Technologies, Inc.",0.02%,413.86,1.7,0.41%
+CF,"CF Industries Holding, Inc.",0.02%,112.39,0.83,0.75%
+GPC,Genuine Parts Company,0.02%,118.11,-0.58,-0.49%
+IP,International Paper Co.,0.02%,30.5,-0.05,-0.15%
+BEN,"Franklin Templeton, Inc.",0.02%,31.5,0.05,0.14%
+TKO,"TKO Group Holdings, Inc.",0.02%,222.67,-2.7,-1.20%
+FSLR,"First Solar, Inc.",0.02%,149.44,-0.53,-0.36%
+INVH,Invitation Homes Inc. Common Stock,0.02%,27.55,-0.57,-2.04%
+LYB,LyondellBasell Industries N.V. Class A,0.02%,48.23,0.76,1.59%
+ZBRA,Zebra Technologies Corporation,0.02%,331.03,-3.48,-1.04%
+ALLE,Allegion Public Limited Company,0.02%,183.32,1.16,0.64%
+SOLV,Solventum Corporation,0.02%,88.97,-0.26,-0.29%
+EG,"Everest Group, Ltd.",0.02%,407.13,1.42,0.35%
+SWK,"Stanley Black & Decker, Inc.",0.02%,101.12,-1.37,-1.34%
+LEN,Lennar Corporation Class A,0.02%,63.11,-0.85,-1.34%
+AIZ,"Assurant, Inc.",0.02%,305.88,0.2,0.06%
+HAS,"Hasbro, Inc.",0.02%,106.29,-2.04,-1.89%
+MAS,Masco Corporation,0.02%,76.83,-0.27,-0.36%
+APA,APA Corporation Common Stock,0.02%,43.03,0.63,1.50%
+DOC,"Healthpeak Properties, Inc.",0.02%,20.77,-0.16,-0.74%
+MAA,"Mid-America Apartment Communities, Inc.",0.02%,121.98,-1.15,-0.94%
+GNRC,GENERAC HOLDINGS INC,0.02%,239.13,-3.08,-1.27%
+SJM,The J.M. Smucker Company,0.02%,130.25,-0.47,-0.36%
+WY,Weyerhaeuser Company,0.02%,19.32,-0.16,-0.85%
+TXT,"Textron, Inc.",0.02%,81.32,-1.04,-1.26%
+REG,Regency Centers Corporation,0.02%,73.75,-0.09,-0.13%
+FICO,Fair Isaac Corporation,0.02%,630.22,-10.18,-1.59%
+BAX,Baxter International Inc.,0.02%,25.82,-0.48,-1.81%
+AVY,Avery Dennison Corp.,0.02%,176.32,0.58,0.33%
+ERIE,Erie Indemnity Co,0.02%,254.16,-0.56,-0.22%
+TRMB,Trimble Inc. Common Stock,0.02%,57.48,-0.28,-0.48%
+FIS,"Fidelity National Information Services, Inc.",0.02%,24.98,-0.18,-0.70%
+MKC,"McCormick & Company, Incorporated Non-VTG CS",0.02%,47.62,-0.56,-1.15%
+CSGP,CoStar Group Inc,0.02%,31.71,-0.13,-0.39%
+GDDY,GoDaddy Inc,0.02%,104.99,0.62,0.60%
+HII,"Huntington Ingalls Industries, Inc.",0.02%,323.05,3.19,1.00%
+NVR,"NVR, Inc.",0.02%,4768.59,-76.75,-1.58%
+BF.B,Brown-Forman Corporation Class B,0.02%,27.45,-0.06,-0.20%
+CLX,Clorox Company,0.02%,103.85,-0.03,-0.03%
+DPZ,Domino's Pizza Inc.,0.02%,380.98,0.58,0.15%
+IVZ,Invesco LTD,0.02%,28.01,-0.09,-0.32%
+UDR,"UDR, Inc.",0.02%,38.31,-0.31,-0.79%
+PNW,Pinnacle West Capital Corporation,0.02%,99.92,-0.08,-0.08%
+LII,Lennox International Inc.,0.02%,352.45,-3.62,-1.02%
+UHS,"Universal Health Services, Inc. Class B",0.02%,197.4,-1.01,-0.51%
+IT,"Gartner, Inc.",0.02%,176.34,1.7,0.97%
+JKHY,Henry (Jack) & Associates,0.02%,156.76,-2.77,-1.74%
+FDS,Factset Research Systems,0.02%,307.92,-4.86,-1.55%
+COO,"The Cooper Companies, Inc. Common Stock",0.02%,57.97,-0.58,-0.99%
+GL,Globe Life Inc.,0.02%,142.81,-0.11,-0.08%
+PNR,Pentair plc,0.02%,66.17,-0.41,-0.62%
+LULU,lululemon athletica inc.,0.02%,97.86,-1.22,-1.23%
+HRL,Hormel Foods Corporation,0.02%,18.77,-0.16,-0.87%
+DVA,DaVita Inc.,0.02%,162.99,-2.47,-1.50%
+ALGN,Align Technology Inc,0.02%,145.34,-0.59,-0.40%
+BXP,"BXP, Inc.",0.02%,63.48,-0.8,-1.25%
+CPT,Camden Property Trust,0.01%,100.83,-1.14,-1.12%
+DECK,Deckers Outdoor Corp,0.01%,74.09,-0.83,-1.10%
+PODD,Insulet Corporation,0.01%,139.3,-4.56,-3.17%
+ALB,Albemarle Corporation,0.01%,81.53,-1.08,-1.31%
+FRT,Federal Realty Investment Trust,0.01%,110.58,-0.35,-0.32%
+NWSA,News Corporation Class A Common Stock,0.01%,26.56,-0.24,-0.91%
+HSIC,Henry Schein Inc,0.01%,85.1,-0.9,-1.04%
+MGM,MGM RESORTS INTERNATIONAL,0.01%,33.13,-0.2,-0.62%
+WYNN,Wynn Resorts Ltd,0.01%,81.36,0.23,0.29%
+AOS,A.O. Smith Corporation,0.01%,61.55,-0.1,-0.17%
+NCLH,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,0.01%,17.52,-0.38,-2.09%
+APTV,Aptiv PLC,0.01%,37.31,-0.42,-1.11%
+NWS,News Corporation Class B Common Stock,0.01%,30.05,-0.3,-1.00%
